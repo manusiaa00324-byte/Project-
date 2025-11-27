@@ -1,0 +1,151 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* BODY */
+body {
+    background: #eef2f7; /* abu muda */
+    color: #333;
+    line-height: 1.7;
+}
+
+/* NAVBAR */
+header {
+    width: 100%;
+    padding: 20px 40px;
+    background: #7ab8f5; /* biru muda */
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+nav a {
+    margin-left: 18px;
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #dff1ff;
+}
+
+/* SECTION */
+section {
+    padding: 120px 40px 60px;
+    max-width: 900px;
+    margin: auto;
+}
+
+/* HOME */
+#home {
+    text-align: center;
+}
+
+#home h2 {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+#home p {
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+/* FOTO PROFIL */
+.foto-saya {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* TITLE SECTION */
+section h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    border-left: 5px solid #7ab8f5;
+    padding-left: 10px;
+}
+
+/* PARAGRAF */
+section p {
+    font-size: 18px;
+}
+
+/* PROJECTS */
+.grid-projek {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* CONTACT FORM */
+form input,
+form textarea {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    margin-top: 12px;
+    border-radius: 8px;
+    border: 1px solid #aaa;
+}
+
+button {
+    padding: 12px 20px;
+    background: #7ab8f5;
+    border: none;
+    margin-top: 15px;
+    font-size: 16px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #5ca7ef;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+    margin-top: 40px;
+    opacity: 0.7;
+}
